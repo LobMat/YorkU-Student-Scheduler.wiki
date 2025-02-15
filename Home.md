@@ -12,8 +12,8 @@ To run our front-end application, navigate to the frontend directory in your ter
 
 it should give you a link which you can open in the browser and interact with. If this doesn't work, try:
 
-`npm install\n 
-npm audit fix --force\nn
-npm run dev`
+`npm install`
+`npm audit fix --force`
+`npm run dev`
 
  You need to have node.js/npm installed on your device to be able to execute these commands.
