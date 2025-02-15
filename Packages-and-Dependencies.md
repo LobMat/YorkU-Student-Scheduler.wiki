@@ -19,7 +19,7 @@
   * CourseService.js (handles the logic when interacting with Courses, such as adding reviews, calculating user data relations).
   * InstructorService.js (handles the logic when interacting with Instructors, such as adding reviews, calculating user data relations).
   * Reviews.js (handles the logic behind adding reviews and sorting through them).
-* /data - covers the Database classes | dependencies: firestore and related packages
+* /data - covers the Database classes
   * DatabaseInterface.js (an abstract set of methods that can be implemented by both the stub database and real database, when implemented) 
   * StubDatabase.js (a set of HashMaps which emulate how we plan to implement our storage in Firestore, our real database).
   * DummyCourseData.js (a method that writes hard-coded courses to a database used for testing).
