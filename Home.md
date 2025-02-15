@@ -14,7 +14,7 @@ This repository contains the implementation of a Course Schedule Builder for Yor
 ### development: 
 * Jest - unit testing framework for JavaScript files.
 
-##Packages
+## Packages
 ### backend/src: 
 * /models - our business object representations with some local data logic and helper methods
   * Account.js (user account session. Stores things like preferences, saved courses, friends)
