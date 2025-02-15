@@ -1,8 +1,4 @@
 ## Dependencies
-### backend: 
-* Express.js - Node.js web app framework for server-side logic for handling HTTP requests, routing, and middleware.
-* CORS - Node.js package allowing front-end app and server to run on two different local ports and send each other data.
-* Firestore (and related packages) - allows us to communicate from our server to our real database once implemented.
 ### frontend:
 * React.js - A JavaScript library for building flexible and efficient user interfaces. The core library behind our front-side of the app.
 * Vite - Used for bundling and running the front-end application.
