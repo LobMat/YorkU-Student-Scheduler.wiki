@@ -12,7 +12,7 @@
 
 ## Packages
 ### backend/src:
-* **_/models_ - our business object representations with some local data logic and helper methods**
+* /models - our business object representations with some local data logic and helper methods
   * Account.js (user account session. Stores things like preferences, saved courses, friends)
   * Course.js (course object. This data is mostly static barring student reviews and statistics)
   * Instructor.js (instructor object, also for storing reviews and making connections between 'Course' and 'Review' Objects)
