@@ -16,8 +16,8 @@ This repository contains the implementation of a Course Schedule Builder for Yor
 ##Packages
 ### backend: 
 * Models - our business object representations used for simplified data manipulation and 
-* * Account.js (user account session. Stores things like preferences, saved courses, friends)
-* * Course.js (course object. This data is mostly static barring student reviews and statistics)
-* * Instructor.js (instructor object, also for storing reviews and making connections between 'Course' and 'Review' Objects)
-* * Reviews.js (reviews with numerical and textual aspects, linked to both courses and instructors for sorting purposes).
+ * Account.js (user account session. Stores things like preferences, saved courses, friends)
+ * Course.js (course object. This data is mostly static barring student reviews and statistics)
+ * Instructor.js (instructor object, also for storing reviews and making connections between 'Course' and 'Review' Objects)
+ * Reviews.js (reviews with numerical and textual aspects, linked to both courses and instructors for sorting purposes).
 * 
