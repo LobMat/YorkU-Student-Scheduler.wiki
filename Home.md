@@ -33,3 +33,28 @@ Next, open another terminal and run:
 This starts the server.
 
 ## iteration 2
+
+In this iteration, we introduced several improvements to enhance the YorkU Student Scheduler experience.
+
+Database Integration
+	•The application now utilizes a SQL database for efficient data storage and retrieval.
+
+Friend Management Enhancements
+	•Users can now remove friends and view pending friend requests, making social interactions more flexible.
+
+Course Reviews Feature
+	•Added the ability for students to view user-submitted course reviews, helping them make informed course selections.
+
+Friend Schedule Sharing
+	•Users can now view friends’ schedules, allowing better coordination when planning courses together.
+
+Custom Activities
+	•Implemented the ability to add custom activities to schedules, providing more flexibility in personalizing academic plans.
+
+Improved Course Time Selection
+	•The course time selection interface has been enhanced for a smoother and more intuitive scheduling experience.
+
+Optimized Average Time Calculation
+	•Further improvements were made to the average time add-on, refining scheduling accuracy and efficiency.
+
+These updates align with our goal of making the YorkU Student Scheduler more user friendly and feature rich.
